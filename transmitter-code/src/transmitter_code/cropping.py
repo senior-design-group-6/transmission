@@ -3,6 +3,8 @@ import os
 import cv2
 import numpy as np
 
+# Citation: Used ChatGPT to help us improve/fix our find_red_circle() function/algorithim 
+# This was due to failure of previous algorithim to fully sort through/distinguish between all dummy images and true death star images
 
 def find_red_circle(
     image: np.ndarray,
